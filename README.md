@@ -1,16 +1,18 @@
-# React + Vite
+# Sudarshan Baral
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio built with React and Vite. I made this to put my projects, skills, and background in one clean, minimal space.
 
-Currently, two official plugins are available:
+## What's Inside
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Hero & Layout:** Dark monochrome theme with bold typography, subtle background stripes, and a custom cursor.
+- **Interactive Portrait:** Tracks mouse movement with a slight 3D tilt on desktop and blends cleanly into the background on mobile.
+- **Projects:** Features **Project Jeevan** (a disaster awareness and mapping platform for Nepal) and a **Student Management System**.
+- **Mobile Friendly:** Responsive layout across desktop and phone screens.
 
-## React Compiler
+## Built With
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript & CSS
+- Vite
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
