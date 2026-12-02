@@ -1,15 +1,17 @@
+const socials = [
+  { label: "GitHub", href: "https://github.com/Ramu33445" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/sudarshanbrl/" },
+];
 
 function Contact() {
   return (
     <section className="contact" id="contact">
-
       <div className="contact-header">
         <span className="section-label">04 / GET IN TOUCH</span>
-        <span className="about-line"></span>
+        <span className="about-line" />
       </div>
 
       <div className="contact-main">
-
         <span className="contact-small">
           HAVE AN IDEA? LET'S CREATE SOMETHING MEANINGFUL
         </span>
@@ -23,22 +25,16 @@ function Contact() {
         </h2>
 
         <p>
-          Open to new connections, exciting opportunities
-          and collaborations with people who love
-          building meaningful things
+          Open to new connections, exciting opportunities, and collaborations
+          with people who love building meaningful things.
         </p>
 
-        <a
-          href="mailto:baralsudarsan51@gmail.com"
-          className="contact-button"
-        >
-          LET'S TALK ↗
+        <a href="mailto:baralsudarsan51@gmail.com" className="contact-button">
+          LET'S TALK
         </a>
-
       </div>
 
       <div className="contact-bottom">
-
         <div className="contact-location">
           <span>LOCATION</span>
           <p>Pokhara, Nepal 🇳🇵</p>
@@ -48,32 +44,25 @@ function Contact() {
           <span>FIND ME ONLINE</span>
 
           <div>
-            <a
-              href="https://github.com/Ramu33445"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub ↗
-            </a>
-
-            <a
-              href="https://www.linkedin.com/in/sudarshanbrl/"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn ↗
-            </a>
+            {socials.map((item) => (
+              <a
+                key={item.label}
+                href={item.href}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {item.label}
+              </a>
+            ))}
           </div>
         </div>
-
       </div>
 
       <footer className="contact-footer">
         <span>© 2026 SUDARSHAN BARAL</span>
         <span>DESIGNED & BUILT WITH CURIOSITY</span>
-        <a href="#home">BACK TO TOP ↑</a>
+        <a href="#home">BACK TO TOP</a>
       </footer>
-
     </section>
   );
 }

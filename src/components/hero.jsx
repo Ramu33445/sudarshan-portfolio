@@ -1,80 +1,106 @@
-
 import { useState } from "react";
 import heroImage from "../assets/sudu1.png";
 
 function Hero() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [tilt, setTilt] = useState({ x: 0, y: 0 });
 
   const closeMenu = () => setMenuOpen(false);
 
-  return (
-    <section className="hero" id="home">
+  const handleMouseMove = (e) => {
+    const { left, top, width, height } = e.currentTarget.getBoundingClientRect();
+    const x = ((e.clientX - left) / width - 0.5) * 14;
+    const y = ((e.clientY - top) / height - 0.5) * -14;
+    setTilt({ x, y });
+  };
 
-      <nav className="navbar">
-        <a href="#home" className="brand" onClick={closeMenu}>
-          <span className="logo">SB</span>
-          <span>Sudarshan Baral</span>
+  const handleMouseLeave = () => {
+    setTilt({ x: 0, y: 0 });
+  };
+
+  return (
+    <section
+      className="hero hero-editorial"
+      id="home"
+      onMouseMove={handleMouseMove}
+      onMouseLeave={handleMouseLeave}
+    >
+      <nav className="editorial-nav">
+        <a href="#home" className="editorial-brand" onClick={closeMenu}>
+          <span>SB</span>
+          <strong>SUDARSHAN BARAL</strong>
         </a>
 
         <button
-          className="menu-toggle"
+          className="editorial-menu-toggle"
           onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation menu"
+          aria-label="Toggle navigation"
           aria-expanded={menuOpen}
         >
           {menuOpen ? "✕" : "☰"}
         </button>
 
-        <div className={`nav-links ${menuOpen ? "active" : ""}`}>
-          <a href="#home" onClick={closeMenu}>Home</a>
-          <a href="#about" onClick={closeMenu}>About</a>
-          <a href="#projects" onClick={closeMenu}>Projects</a>
-          <a href="#skills" onClick={closeMenu}>Skills</a>
-          <a href="#contact" onClick={closeMenu}>Contact</a>
+        <div className={`editorial-links ${menuOpen ? "active" : ""}`}>
+          <a href="#home" onClick={closeMenu}>HOME</a>
+          <a href="#about" onClick={closeMenu}>ABOUT</a>
+          <a href="#projects" onClick={closeMenu}>WORK</a>
+          <a href="#skills" onClick={closeMenu}>SKILLS</a>
+          <a href="#contact" onClick={closeMenu}>CONTACT</a>
         </div>
       </nav>
 
-      <div className="hero-top">
-        <span>● COMPUTER ENGINEERING STUDENT — IOE WRC</span>
-        <span>BUILD · LEARN · INNOVATE</span>
+      <div className="editorial-meta">
+        <span>POKHARA, NEPAL</span>
+        <span>BE COMPUTER ENGINEERING · IOE WRC</span>
       </div>
 
-      <div className="hero-name">
+      <div className="editorial-art" aria-hidden="true">
+        <span className="art-stripe-one" />
+        <span className="art-stripe-two" />
+      </div>
+
+      <div className="editorial-heading">
+        <span className="editorial-eyebrow">WELCOME TO MY DIGITAL SPACE</span>
+
         <h1>
           SUDARSHAN
           <br />
-          BARAL
+          BARAL<span>.</span>
         </h1>
+
+        <p className="editorial-subtitle">
+          COMPUTER ENGINEERING STUDENT
+          <br />
+          DEVELOPER · TECHNOLOGY ENTHUSIAST
+        </p>
       </div>
 
-      <img
-        src={heroImage}
-        alt="Portrait of Sudarshan Baral"
-        className="hero-image"
-      />
+      <div
+        className="editorial-portrait"
+        style={{
+          transform: `perspective(900px) rotateY(${tilt.x}deg) rotateX(${tilt.y}deg) translateY(${Math.abs(tilt.x) * -0.4}px)`,
+        }}
+      >
+        <img src={heroImage} alt="Sudarshan Baral" />
+      </div>
 
-      <div className="hero-intro">
-        <p className="hero-tagline">
-          Turning ideas
-          <br />
-          into <span>reality</span>
-        </p>
+      <div className="editorial-bottom">
+        <div className="editorial-intro">
+          <span>01 — THE JOURNEY</span>
+          <h2>
+            BUILDING IDEAS
+            <br />
+            INTO REALITY
+          </h2>
+        </div>
 
-        <p className="hero-description">
-          Computer Engineering Student
-          <br />
-          Developer | Technology Enthusiast
-          <br />
-          Based in Nepal, building for the future
-        </p>
-
-        <div className="socials">
+        <div className="editorial-socials">
           <a
             href="https://github.com/Ramu33445"
             target="_blank"
             rel="noreferrer"
           >
-            GitHub ↗
+            GITHUB
           </a>
 
           <a
@@ -82,26 +108,17 @@ function Hero() {
             target="_blank"
             rel="noreferrer"
           >
-            LinkedIn ↗
+            LINKEDIN
           </a>
 
-          <a href="mailto:baralsudarsan51@gmail.com">
-            Email ↗
-          </a>
+          <a href="mailto:baralsudarsan51@gmail.com">EMAIL</a>
         </div>
       </div>
 
-      <div className="explore-panel">
-        <span>● CURRENTLY EXPLORING</span>
-        <p>Software Engineering / AI / ML</p>
+      <div className="editorial-footer">
+        <span>BUILD · LEARN · INNOVATE</span>
+        <span>SCROLL TO EXPLORE</span>
       </div>
-
-      <footer className="hero-footer">
-        <span>BASED IN NEPAL 🇳🇵</span>
-        <span>BE COMPUTER ENGINEERING — IOE WRC</span>
-        <span>SCROLL TO EXPLORE ↓</span>
-      </footer>
-
     </section>
   );
 }
