@@ -35,7 +35,7 @@ function Hero() {
       </nav>
 
       <div className="hero-top">
-        <span>● COMPUTER ENGINEERING STUDENT · IOE WRC</span>
+        <span>● COMPUTER ENGINEERING STUDENT — IOE WRC</span>
         <span>BUILD · LEARN · INNOVATE</span>
       </div>
 
@@ -43,7 +43,7 @@ function Hero() {
         <h1>
           SUDARSHAN
           <br />
-          BARAL<span>.</span>
+          BARAL
         </h1>
       </div>
 
@@ -55,23 +55,33 @@ function Hero() {
 
       <div className="hero-intro">
         <p className="hero-tagline">
-          I build things
+          Turning ideas
           <br />
-          that solve <span>real</span> problems.
+          into <span>reality</span>
         </p>
 
         <p className="hero-description">
-          Computer Engineer | Developer | AI/ML Enthusiast
+          Computer Engineering Student
           <br />
-          From Nepal, dreaming big.
+          Developer | Technology Enthusiast
+          <br />
+          Based in Nepal, building for the future
         </p>
 
         <div className="socials">
-          <a href="https://github.com/Ramu33445" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/Ramu33445"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub ↗
           </a>
 
-          <a href="https://www.linkedin.com/in/sudarshanbrl/" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/in/sudarshanbrl/"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn ↗
           </a>
 
@@ -83,13 +93,13 @@ function Hero() {
 
       <div className="explore-panel">
         <span>● CURRENTLY EXPLORING</span>
-        <p>AI / Machine Learning</p>
+        <p>Software Engineering / AI / ML</p>
       </div>
 
       <footer className="hero-footer">
         <span>BASED IN NEPAL 🇳🇵</span>
-        <span>BE COMPUTER ENGINEERING · IOE WRC</span>
-        <span>SCROLL ↓</span>
+        <span>BE COMPUTER ENGINEERING — IOE WRC</span>
+        <span>SCROLL TO EXPLORE ↓</span>
       </footer>
 
     </section>

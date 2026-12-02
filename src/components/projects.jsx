@@ -5,26 +5,27 @@ const projects = [
     name: "PROJECT JEEVAN",
     category: "AI / DISASTER TECHNOLOGY",
     description:
-      "A disaster prediction and awareness project concept focused on Nepal.",
-    tags: ["JavaScript", "Node.js", "AI/ML"],
+      "A Nepal-focused disaster awareness platform designed to bring disaster information, interactive mapping and safety resources together",
+    tags: ["React", "Node.js", "AI / ML", "Leaflet"],
     status: "IN DEVELOPMENT",
     link: "https://github.com/"
   },
   {
     number: "02",
     name: "STUDENT MANAGEMENT SYSTEM",
-    category: "BACKEND DEVELOPMENT",
+    category: "FULL STACK DEVELOPMENT",
     description:
-      "A collaborative project focused on student management and learning management features.",
-    tags: ["Node.js", "Express.js", "MongoDB"],
+      "A collaborative learning project focused on building student management and learning management features",
+    tags: ["JavaScript", "Node.js", "Express.js", "MongoDB"],
     status: "LEARNING & BUILDING",
-    link: "https://github.com/"
+    link: "https://github.com/Ramu33445"
   }
 ];
 
 function Projects() {
   return (
     <section className="projects" id="projects">
+
       <div className="projects-header">
         <span className="section-label">02 / SELECTED WORK</span>
         <span className="about-line"></span>
@@ -32,21 +33,34 @@ function Projects() {
 
       <div className="projects-title">
         <h2>
-          THINGS I'VE
+          IDEAS INTO
           <br />
-          BEEN <span>BUILDING.</span>
+          <span>REALITY</span>
         </h2>
-        <p>Ideas, experiments and projects that turn curiosity into creation.</p>
+
+        <p>
+          A collection of projects, experiments and ideas
+          shaped through curiosity and continuous learning
+        </p>
       </div>
 
       <div className="project-list">
+
         {projects.map((project) => (
           <article className="project-card" key={project.number}>
-            <div className="project-number">{project.number}</div>
+
+            <div className="project-number">
+              {project.number}
+            </div>
 
             <div className="project-info">
-              <span className="project-category">{project.category}</span>
+
+              <span className="project-category">
+                {project.category}
+              </span>
+
               <h3>{project.name}</h3>
+
               <p>{project.description}</p>
 
               <div className="project-tags">
@@ -54,22 +68,34 @@ function Projects() {
                   <span key={tag}>{tag}</span>
                 ))}
               </div>
+
             </div>
 
             <div className="project-action">
+
               <span>{project.status}</span>
-              <a href={project.link} target="_blank" rel="noreferrer">
+
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`View ${project.name} on GitHub`}
+              >
                 ↗
               </a>
+
             </div>
+
           </article>
         ))}
+
       </div>
 
       <div className="projects-footer">
-        <span>MORE EXPERIMENTS COMING SOON</span>
-        <span>BUILD. BREAK. LEARN. REPEAT.</span>
+        <span>MORE PROJECTS COMING SOON</span>
+        <span>BUILD · EXPERIMENT · EVOLVE</span>
       </div>
+
     </section>
   );
 }

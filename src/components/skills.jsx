@@ -7,23 +7,27 @@ const skillGroups = [
   },
   {
     number: "02",
-    title: "FRONTEND DEVELOPMENT",
+    title: "FRONTEND ENGINEERING",
     skills: ["HTML", "CSS", "React"]
   },
   {
     number: "03",
-    title: "BACKEND DEVELOPMENT",
+    title: "BACKEND ENGINEERING",
     skills: ["Node.js", "Express.js", "REST APIs"]
   },
   {
     number: "04",
-    title: "DATABASES & TOOLS",
+    title: "DATABASES & DEVELOPMENT TOOLS",
     skills: ["MongoDB", "Git", "GitHub", "VS Code"]
   },
   {
     number: "05",
-    title: "CURRENTLY EXPLORING",
-    skills: ["Artificial Intelligence", "Machine Learning", "Data Structures"]
+    title: "AREAS OF EXPLORATION",
+    skills: [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Structures"
+    ]
   }
 ];
 
@@ -38,22 +42,25 @@ function Skills() {
 
       <div className="skills-title">
         <h2>
-          MY TECH
+          THE TECHNOLOGY
           <br />
-          <span>ARSENAL.</span>
+          <span>I EXPLORE</span>
         </h2>
 
         <p>
-          Technologies I'm learning, exploring
-          and using to turn ideas into reality.
+          Tools, languages and concepts shaping
+          my journey as a developer
         </p>
       </div>
 
       <div className="skills-list">
+
         {skillGroups.map((group) => (
           <div className="skill-row" key={group.number}>
 
-            <span className="skill-number">{group.number}</span>
+            <span className="skill-number">
+              {group.number}
+            </span>
 
             <h3>{group.title}</h3>
 
@@ -65,6 +72,7 @@ function Skills() {
 
           </div>
         ))}
+
       </div>
 
       <div className="skills-note">

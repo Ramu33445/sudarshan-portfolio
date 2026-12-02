@@ -9,8 +9,9 @@ function Contact() {
       </div>
 
       <div className="contact-main">
+
         <span className="contact-small">
-          HAVE AN IDEA? LET'S MAKE IT HAPPEN.
+          HAVE AN IDEA? LET'S CREATE SOMETHING MEANINGFUL
         </span>
 
         <h2>
@@ -18,21 +19,22 @@ function Contact() {
           <br />
           SOMETHING
           <br />
-          <span>GREAT.</span>
+          <span>EXTRAORDINARY</span>
         </h2>
 
         <p>
-          I'm always open to connecting with people,
-          exploring opportunities and collaborating
-          on interesting projects.
+          Open to new connections, exciting opportunities
+          and collaborations with people who love
+          building meaningful things
         </p>
 
         <a
           href="mailto:baralsudarsan51@gmail.com"
           className="contact-button"
         >
-          SAY HELLO ↗
+          LET'S TALK ↗
         </a>
+
       </div>
 
       <div className="contact-bottom">
@@ -68,7 +70,7 @@ function Contact() {
 
       <footer className="contact-footer">
         <span>© 2026 SUDARSHAN BARAL</span>
-        <span>DESIGNED & BUILT WITH CURIOSITY.</span>
+        <span>DESIGNED & BUILT WITH CURIOSITY</span>
         <a href="#home">BACK TO TOP ↑</a>
       </footer>
 

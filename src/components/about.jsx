@@ -14,38 +14,44 @@ function About() {
           <h2>
             CURIOUS
             <br />
-            BY NATURE<span>.</span>
+            BY NATURE
           </h2>
         </div>
 
         <div className="about-description">
+
           <p className="about-lead">
-            Hey, I'm Sudarshan — a Computer Engineering
-            student who loves turning ideas into reality.
+            I'm Sudarshan — a Computer Engineering student
+            driven by curiosity, creativity and the desire
+            to build meaningful things
           </p>
 
           <p>
-            Currently studying at the Institute of Engineering,
-            Paschimanchal Campus(WRC), Pokhara, Nepal. I'm passionate
-            about technology, problem-solving and building things
-            that make a difference.
+            Currently pursuing my BE in Computer Engineering
+            at the Institute of Engineering, Paschimanchal
+            Campus (WRC), Pokhara, Nepal
           </p>
 
           <p>
-            I'm exploring Artificial Intelligence and Machine
-            Learning while strengthening my foundations in
-            software development and computer science.
+            My interests lie in software development,
+            problem-solving and emerging technologies
+            I'm continuously exploring Artificial Intelligence
+            and Machine Learning while strengthening my
+            foundations in computer science
           </p>
 
           <p>
-            I believe every great developer starts with curiosity,
-            consistency and the willingness to keep learning.
+            For me, learning is a continuous process
+            Every challenge is an opportunity to think
+            differently, experiment and grow
           </p>
+
         </div>
 
       </div>
 
       <div className="about-bottom">
+
         <div>
           <span>01</span>
           <p>ALWAYS LEARNING</p>
@@ -53,13 +59,14 @@ function About() {
 
         <div>
           <span>02</span>
-          <p>BUILDING PROJECTS</p>
+          <p>BUILDING IDEAS</p>
         </div>
 
         <div>
           <span>03</span>
-          <p>THINKING BIG</p>
+          <p>THINKING BEYOND</p>
         </div>
+
       </div>
 
     </section>

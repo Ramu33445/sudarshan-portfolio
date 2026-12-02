@@ -1,17 +1,12 @@
 
-/* =========================================
-   SUDARSHAN BARAL — PERSONAL PORTFOLIO
-   Cinematic dark / minimalist tech aesthetic
-========================================= */
-
 :root {
-  --bg: #080808;
-  --surface: #111111;
-  --surface-light: #171717;
-  --white: #f5f5f5;
-  --muted: #929292;
+  --bg: #050505;
+  --surface: #0c0c0c;
+  --surface-light: #151515;
+  --white: #ffffff;
+  --muted: #999999;
   --line: #292929;
-  --accent: #a3e635;
+  --accent: #f5f5f5;
 }
 
 * {
@@ -63,7 +58,7 @@ h1, h2, h3, p {
   background:
      radial-gradient(
     circle at 50% 45%,
-    rgba(163, 230, 53, 0.09),
+    rgba(255, 255, 255, 0.07),
     transparent 35%
   ),
   radial-gradient(
@@ -1001,13 +996,13 @@ button {
 
 /* Navigation hover */
 .nav-links a:hover {
-  color: #a3e635;
+  color: #f5f5f5;
 }
 
 /* Social links hover */
 .socials a:hover,
 .contact-socials a:hover {
-  color: #a3e635;
+  color: #f5f5f5;
   transform: translateY(-3px);
 }
 
@@ -1018,7 +1013,7 @@ button {
 }
 
 .project-card:hover {
-  border-color: #a3e635;
+  border-color: #f5f5f5;
   transform: translateY(-4px);
 }
 
@@ -1028,7 +1023,7 @@ button {
 }
 
 .skill-tags span:hover {
-  background: #a3e635;
+  background: #f5f5f5;
   color: #080808;
   transform: translateY(-3px);
 }
@@ -1036,7 +1031,7 @@ button {
 /* Contact button hover */
 .contact-button:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 25px rgba(163, 230, 53, 0.18);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.18);
 }
 /* Scroll reveal animation */
 .about,
@@ -1061,7 +1056,7 @@ button {
   position: fixed;
   width: 18px;
   height: 18px;
-  border: 2px solid #a3e635;
+  border: 2px solid #f5f5f5;
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999;
@@ -1076,7 +1071,7 @@ button {
 .custom-cursor.cursor-hover {
   width: 42px;
   height: 42px;
-  background: rgba(163, 230, 53, 0.12);
+  background: rgba(255, 255, 255, 0.12);
 }
 
 /* Hide on touch devices */
@@ -1091,7 +1086,7 @@ button {
   display: none;
   background: transparent;
   border: none;
-  color: #a3e635;
+  color: #f5f5f5;
   font-size: 28px;
   cursor: pointer;
   z-index: 1001;
@@ -1119,7 +1114,7 @@ button {
     align-items: flex-start;
     gap: 22px;
     background: rgba(17, 17, 17, 0.97);
-    border: 1px solid rgba(163, 230, 53, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: 12px;
     z-index: 1000;
   }
@@ -1130,5 +1125,191 @@ button {
 
   .nav-links a {
     font-size: 15px;
+  }
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.hero {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 255, 255, 0.075), transparent 38%),
+    radial-gradient(ellipse at 50% 45%, #202020 0%, #101010 42%, #050505 80%);
+}
+
+.logo {
+  background: #ffffff;
+  color: #050505;
+}
+
+.nav-links a,
+.socials a,
+.contact-socials a,
+.project-action a,
+.skill-tags span,
+.contact-button {
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.nav-links a:hover,
+.socials a:hover,
+.contact-socials a:hover,
+.contact-footer a:hover {
+  color: #ffffff;
+}
+
+.project-card:hover {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.045), transparent);
+  border-color: #666666;
+}
+
+.project-action a:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #050505;
+  transform: translateY(-3px);
+}
+
+.skill-tags span:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #050505;
+  transform: translateY(-3px);
+}
+
+.contact-button {
+  background: #ffffff;
+  color: #050505;
+}
+
+.contact-button:hover {
+  background: #dcdcdc;
+  color: #050505;
+  box-shadow: 0 10px 35px rgba(255, 255, 255, 0.12);
+}
+
+.custom-cursor {
+  border-color: #ffffff;
+}
+
+.custom-cursor.cursor-hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.menu-toggle {
+  color: #ffffff;
+}
+
+.nav-links {
+  backdrop-filter: blur(16px);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+.project-card {
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    padding 0.3s ease;
+}
+
+/* Keep the mobile navigation controls on one row */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .menu-toggle {
+    margin-left: auto;
+  }
+}
+@media (max-width: 420px) {
+  .hero {
+    min-height: 820px;
+  }
+
+  .hero-name h1 {
+    font-size: clamp(42px, 11.5vw, 58px);
+  }
+
+  .hero-intro {
+    width: 190px;
+  }
+
+  .hero-tagline {
+    font-size: 21px;
+  }
+
+  .explore-panel {
+    right: 5%;
+    max-width: 145px;
+    padding: 10px;
+  }
+
+  .explore-panel p {
+    font-size: 10px;
+  }
+
+  .about-bottom {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .contact-main h2 {
+    font-size: clamp(45px, 11vw, 58px);
+    letter-spacing: -3px;
+  }
+}
+.hero,
+.about,
+.projects,
+.skills,
+.contact {
+  overflow-x: clip;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .about,
+  .projects,
+  .skills,
+  .contact {
+    opacity: 1;
+    transform: none;
   }
 }
