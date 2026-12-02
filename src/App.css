@@ -1313,3 +1313,103 @@ button:focus-visible {
     transform: none;
   }
 }
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 820px;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .hero-top {
+    top: 125px;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .hero-top span {
+    max-width: 48%;
+    line-height: 1.6;
+  }
+
+  .hero-name {
+    top: 31%;
+    padding: 0 12px;
+  }
+
+  .hero-name h1 {
+    font-size: clamp(42px, 11.5vw, 58px);
+    line-height: 0.95;
+  }
+
+  .hero-image {
+    height: 49%;
+    max-width: 90%;
+  }
+
+  .hero-intro {
+    left: 6%;
+    bottom: 105px;
+    width: 52%;
+    z-index: 5;
+  }
+
+  .hero-tagline {
+    font-size: 21px;
+    line-height: 1.15;
+  }
+
+  .hero-description {
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .socials {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .socials a {
+    font-size: 10px;
+  }
+
+  .explore-panel {
+    right: 6%;
+    bottom: 285px;
+    width: 140px;
+    max-width: 40%;
+    padding: 12px;
+    z-index: 6;
+  }
+
+  .explore-panel span {
+    font-size: 8px;
+    line-height: 1.5;
+  }
+
+  .explore-panel p {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .hero-footer {
+    bottom: 20px;
+    font-size: 7px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-intro {
+    width: 50%;
+  }
+
+  .hero-tagline {
+    font-size: 19px;
+  }
+
+  .explore-panel {
+    width: 132px;
+    bottom: 290px;
+  }
+}
