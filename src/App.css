@@ -1413,3 +1413,48 @@ button:focus-visible {
     bottom: 290px;
   }
 }
+
+/* MOBILE HERO — FINAL POSITIONING */
+
+@media (max-width: 600px) {
+  .hero-image {
+    height: 43%;
+    max-width: 95%;
+    left: 58%;
+  }
+
+  .explore-panel {
+    top: 43%;
+    bottom: auto;
+    right: 6%;
+    width: 140px;
+    z-index: 6;
+  }
+
+  .hero-intro {
+    left: 6%;
+    bottom: 105px;
+    width: 52%;
+    padding: 10px 8px 10px 0;
+    background: linear-gradient(
+      90deg,
+      rgba(5, 5, 5, 0.95),
+      rgba(5, 5, 5, 0.65),
+      transparent
+    );
+  }
+
+  .hero-description {
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-image {
+    left: 60%;
+  }
+
+  .explore-panel {
+    width: 132px;
+  }
+}
